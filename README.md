@@ -1,5 +1,6 @@
-# Supports Arknights Japan (JP)
 
+# Supports Arknights Japan (JP)
+## Discord: https://discord.gg/Gq8t3uTvet
 ## Player
 
 - **Infinite Cost** — Set DP to 100.
