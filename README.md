@@ -24,11 +24,4 @@
 - **Config** — Select **Save** to keep your settings and key bindings for future sessions.
 - **Menu Key** — Press **Insert** to show or hide the menu. You can assign a different key.
 
-## Keyboard Shortcuts
-
-Select **Bind** next to any feature in Player or World, then press a key to assign it. Use the adjacent button to choose how the shortcut works.
-
-- **Toggle** — Press once to turn the feature on and again to turn it off.
-- **Hold** — Keep the key pressed to activate the feature. Release it to restore the previous state.
-
 <img width="1920" height="963" alt="Arknights JP menu screenshot" src="https://github.com/user-attachments/assets/a052260b-b995-48fd-8e3d-b2f7bc084ebc" />
